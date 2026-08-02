@@ -262,6 +262,24 @@ vercel.json           SPA deep-link routing
 - Review every `SECURITY DEFINER` function and revoke public execution by default.
 - Back up important business data and test restoration before relying on the app operationally.
 
+## Developed by Nenifix
+
+DEPOT is designed and developed by [Nenifix](https://nenifix.com), a Ghana-based brand-engineering, digital-solutions, fabrication, and STEM-education company founded by Godwin Appiah.
+
+Nenifix works where business operations, design, engineering, and technology meet. Its work spans brand strategy and identity, software and digital platforms, print and packaging, signage and fabrication, as well as practical robotics, AI, and STEM-learning programmes. This combination gives the company a grounded understanding of both the physical workplace and the digital systems needed to run it.
+
+DEPOT reflects that approach. It is not conceived as generic invoicing software: it is a practical operating tool for African sand yards, depots, and building-material businesses that need clearer sales records, honest stock movement, controlled customer credit, and mobile access without maintaining expensive server infrastructure.
+
+Nenifix builds systems that are:
+
+- **Practical:** designed around the way people actually work.
+- **Accessible:** straightforward for owners, cashiers, and operational teams.
+- **Locally grounded:** informed by Ghanaian and wider African business conditions.
+- **Secure and scalable:** built on modern platforms with room for responsible growth.
+- **Connected:** bringing brand, physical operations, and digital tools into one coherent experience.
+
+Learn more at [nenifix.com](https://nenifix.com).
+
 ## License
 
 No license has been granted yet. Add an explicit license before inviting outside contributions or reuse.
